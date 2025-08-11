@@ -1,0 +1,10 @@
+{
+  "redirects": [
+    {
+      "source": "/:slug*",
+      "destination": "https://sunspire.app/demo?c=:slug&utm_source=cold&utm_medium=email&utm_campaign=demo-v1",
+      "permanent": false
+    }
+  ]
+}
+
